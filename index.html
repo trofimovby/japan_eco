@@ -95,16 +95,34 @@
             <img src="logo.png" alt="Логотип Ecotravel" class="h-10 md:h-12 w-auto object-contain" width="160" height="48">
         </a>
 
-        <div class="hidden md:flex h-full items-center gap-8 text-[15px] font-medium text-gray-600 font-sans">
-            <a href="#why" class="hover:text-ecoBlue transition hover:-translate-y-0.5 touch-target flex items-center h-full">Преимущества</a>
-            <a href="#resorts" class="hover:text-ecoPink transition hover:-translate-y-0.5 touch-target flex items-center h-full">Курорты</a>
-            <a href="#gallery" class="hover:text-ecoPink transition hover:-translate-y-0.5 touch-target flex items-center h-full">Атмосфера</a>
-            <a href="#contact" class="hover:text-ecoGreen transition hover:-translate-y-0.5 touch-target flex items-center h-full">Запись</a>
-            <a href="#offices" class="hover:text-gray-900 transition hover:-translate-y-0.5 touch-target flex items-center h-full">Контакты</a>
+        <div class="hidden md:flex h-full items-center gap-6 lg:gap-8 text-[15px] font-medium text-gray-600 font-sans">
+            <a href="#why" class="hover:text-ecoBlue transition hover:-translate-y-0.5 touch-target flex items-center h-full relative group">
+                Преимущества
+                <span class="absolute bottom-[30px] left-0 w-0 h-0.5 bg-ecoBlue transition-all duration-300 group-hover:w-full"></span>
+            </a>
+
+            <a href="#resorts" class="hover:text-ecoPink transition hover:-translate-y-0.5 touch-target flex items-center h-full relative group">
+                Маршруты
+                <span class="absolute bottom-[30px] left-0 w-0 h-0.5 bg-ecoPink transition-all duration-300 group-hover:w-full"></span>
+            </a>
+
+            <a href="#gallery" class="hover:text-ecoPink transition hover:-translate-y-0.5 touch-target flex items-center h-full relative group">
+                Атмосфера
+                <span class="absolute bottom-[30px] left-0 w-0 h-0.5 bg-ecoPink transition-all duration-300 group-hover:w-full"></span>
+            </a>
+
+            <a href="#contact" class="text-ecoGreen font-bold hover:text-green-600 transition hover:-translate-y-0.5 touch-target flex items-center gap-2 h-full">
+                <i class="fa-regular fa-paper-plane"></i>
+                Подбор тура
+            </a>
+
+            <a href="#offices" class="hover:text-gray-900 transition hover:-translate-y-0.5 touch-target flex items-center h-full">
+                Контакты
+            </a>
         </div>
 
         <div class="flex items-center gap-4 md:gap-6 h-full">
-            <a href="tel:+375293657722" class="hidden lg:flex items-center text-sm font-semibold text-gray-500 hover:text-ecoBlue transition whitespace-nowrap font-mono touch-target h-full" aria-label="Позвонить по номеру +375 29 365-77-22">
+            <a href="tel:+375293657722" class="hidden lg:flex items-center text-sm font-bold text-gray-900 hover:text-ecoBlue transition whitespace-nowrap font-mono touch-target h-full">
                 +375 (29) 365-77-22
             </a>
 
@@ -112,20 +130,32 @@
                 Хочу в Японию
             </a>
 
-            <button id="menu-btn" class="md:hidden text-2xl text-gray-800 z-50 focus:outline-none focus:ring-2 focus:ring-ecoBlue rounded touch-target flex items-center justify-center" aria-label="Открыть меню" aria-expanded="false">
+            <button id="menu-btn" class="md:hidden text-2xl text-gray-800 z-50 focus:outline-none focus:ring-2 focus:ring-ecoBlue rounded touch-target flex items-center justify-center p-2" aria-label="Открыть меню">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
     </div>
 </nav>
 
-    <div id="mobile-menu" class="fixed inset-0 bg-white z-[90] transform translate-x-full flex flex-col items-center justify-center space-y-8 md:hidden" role="dialog" aria-modal="true" aria-label="Мобильное меню">
-        <a href="#why" class="text-2xl font-display font-bold text-gray-800 touch-target" onclick="closeMenu()">Преимущества</a>
-        <a href="#gallery" class="text-2xl font-display font-bold text-gray-800 touch-target" onclick="closeMenu()">Атмосфера</a>
-        <a href="#contact" class="text-2xl font-display font-bold text-gray-800 touch-target" onclick="closeMenu()">Запись</a>
-        <a href="#offices" class="text-2xl font-display font-bold text-gray-800 touch-target" onclick="closeMenu()">Контакты</a>
-        <a href="tel:+375293657722" class="text-xl font-mono font-bold text-ecoBlue mt-4 touch-target" aria-label="Позвонить">+375 (29) 365-77-22</a>
-    </div>
+<div id="mobile-menu" class="fixed inset-0 bg-white/98 backdrop-blur-xl z-[90] transform translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 md:hidden shadow-2xl" role="dialog" aria-modal="true">
+
+    <a href="#why" class="text-2xl font-display font-bold text-gray-800 touch-target hover:text-ecoBlue transition" onclick="closeMenu()">Преимущества</a>
+    <a href="#resorts" class="text-2xl font-display font-bold text-gray-800 touch-target hover:text-ecoPink transition" onclick="closeMenu()">Маршруты</a>
+    <a href="#gallery" class="text-2xl font-display font-bold text-gray-800 touch-target hover:text-ecoPink transition" onclick="closeMenu()">Атмосфера</a>
+
+    <a href="#contact" class="text-2xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-ecoBlue to-ecoGreen touch-target" onclick="closeMenu()">
+        ПОДБОР ТУРА
+    </a>
+
+    <a href="#offices" class="text-2xl font-display font-bold text-gray-800 touch-target" onclick="closeMenu()">Контакты</a>
+
+    <div class="w-16 h-1 bg-gray-100 rounded-full my-4"></div>
+
+    <a href="tel:+375293657722" class="text-xl font-mono font-bold text-gray-900 mt-4 touch-target flex items-center gap-2">
+        <i class="fa-solid fa-phone text-ecoBlue"></i>
+        +375 (29) 365-77-22
+    </a>
+</div>
 
     <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-4">
         <a href="tel:+375293657722" class="w-14 h-14 bg-ecoGreen rounded-full flex items-center justify-center text-white shadow-xl hover:scale-110 transition duration-300 animate-[bounce_2s_infinite] touch-target" aria-label="Позвонить нам">
@@ -224,6 +254,95 @@
                     <p class="text-gray-600 leading-relaxed">От заснеженных гор Хоккайдо до тропических пляжей Окинавы и цветения сакуры.</p>
                 </article>
 
+            </div>
+        </div>
+    </section>
+   <section id="group-tours" class="py-24 relative overflow-hidden group">
+
+        <div class="absolute inset-0 z-0">
+            <img src="group_tour.webp"
+                 alt="Групповой тур по Японии"
+                 class="w-full h-full object-cover transition-transform duration-[3s] ease-out group-hover:scale-105 brightness-[0.3]"
+                 loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/80 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+                <div data-aos="fade-right">
+                    <div class="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white/10 border border-[#00AEEF]/50 backdrop-blur-md mb-8">
+                        <i class="fa-solid fa-user-shield text-[#00AEEF]"></i>
+                        <span class="text-white font-display text-xs font-bold tracking-widest uppercase">Полное сопровождение</span>
+                    </div>
+
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-black text-white uppercase leading-[1.1] mb-6 drop-shadow-lg">
+                        Япония <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#EC008C] via-white to-[#00AEEF]">Вместе</span> с Нами
+                    </h2>
+
+                    <p class="text-gray-300 font-sans text-lg leading-relaxed mb-8 max-w-lg border-l-4 border-[#EC008C] pl-6">
+                        Гарантированные русскоязычные группы. Мы продумали каждую минуту: от встречи в аэропорту Нарита до прощального ужина в Осаке.
+                    </p>
+
+                    <div class="flex items-center gap-4 mb-10 text-white/80 font-mono text-sm">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar-check text-[#8DC63F]"></i>
+                            <span>Вылеты каждый месяц</span>
+                        </div>
+                        <div class="w-1 h-1 bg-gray-500 rounded-full"></div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-users text-[#00AEEF]"></i>
+                            <span>Группы до 15 чел.</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-[#00AEEF] to-[#EC008C] text-white font-display font-bold uppercase tracking-wider rounded-full text-center hover:shadow-[0_0_30px_rgba(0,174,239,0.4)] hover:scale-105 transition duration-300">
+                            Получить программу
+                        </a>
+                        <a href="https://t.me/ecotravel_by" target="_blank" class="px-8 py-4 bg-white/5 border border-white/20 hover:bg-white/10 text-white font-display font-bold uppercase tracking-wider rounded-full text-center backdrop-blur-sm transition duration-300 flex items-center justify-center gap-2 group-btn">
+                            <i class="fa-brands fa-telegram group-btn-hover:text-[#00AEEF] transition"></i>
+                            Узнать даты
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6" data-aos="fade-left">
+
+                    <div class="bg-[#1A1A1A]/80 backdrop-blur-md p-6 rounded-[24px] border border-white/5 hover:border-[#00AEEF]/50 transition duration-300 group/card">
+                        <div class="w-10 h-10 rounded-full bg-[#00AEEF]/10 flex items-center justify-center text-[#00AEEF] mb-4 group-hover/card:scale-110 transition">
+                            <i class="fa-solid fa-language text-xl"></i>
+                        </div>
+                        <h4 class="text-white font-bold font-display text-lg mb-2">Русский язык</h4>
+                        <p class="text-gray-400 text-sm">Вам не нужно знать японский. Наши гиды-профи решат любой вопрос на месте.</p>
+                    </div>
+
+                    <div class="bg-[#1A1A1A]/80 backdrop-blur-md p-6 rounded-[24px] border border-white/5 hover:border-[#8DC63F]/50 transition duration-300 group/card">
+                        <div class="w-10 h-10 rounded-full bg-[#8DC63F]/10 flex items-center justify-center text-[#8DC63F] mb-4 group-hover/card:scale-110 transition">
+                            <i class="fa-solid fa-map-location-dot text-xl"></i>
+                        </div>
+                        <h4 class="text-white font-bold font-display text-lg mb-2">Логистика</h4>
+                        <p class="text-gray-400 text-sm">Идеальный тайминг. Скоростные поезда Shinkansen и комфортные автобусы уже включены.</p>
+                    </div>
+
+                    <div class="bg-[#1A1A1A]/80 backdrop-blur-md p-6 rounded-[24px] border border-white/5 hover:border-[#EC008C]/50 transition duration-300 group/card">
+                        <div class="w-10 h-10 rounded-full bg-[#EC008C]/10 flex items-center justify-center text-[#EC008C] mb-4 group-hover/card:scale-110 transition">
+                            <i class="fa-solid fa-ticket text-xl"></i>
+                        </div>
+                        <h4 class="text-white font-bold font-display text-lg mb-2">Все билеты</h4>
+                        <p class="text-gray-400 text-sm">Вход в храмы, подъем на башни, музеи и парки — никаких доплат на месте.</p>
+                    </div>
+
+                    <div class="bg-[#1A1A1A]/80 backdrop-blur-md p-6 rounded-[24px] border border-white/5 hover:border-[#FFF200]/50 transition duration-300 group/card">
+                        <div class="w-10 h-10 rounded-full bg-[#FFF200]/10 flex items-center justify-center text-[#FFF200] mb-4 group-hover/card:scale-110 transition">
+                            <i class="fa-solid fa-suitcase-rolling text-xl"></i>
+                        </div>
+                        <h4 class="text-white font-bold font-display text-lg mb-2">Комфорт 4*</h4>
+                        <p class="text-gray-400 text-sm">Живем в центрах городов. Проверенные отели с завтраками и хорошим сервисом.</p>
+                    </div>
+
+                </div>
             </div>
         </div>
     </section>
